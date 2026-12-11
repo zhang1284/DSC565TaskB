@@ -1,0 +1,12 @@
+{
+    // Use this folder's .venv instead of the default Python set in VS Code.
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    // Use the Python extension's own handling of the Run Python File button, the path that was tested for this folder.
+    "python.useEnvironmentsExtension": false,
+    // Automatic activation can interrupt an install or the Run Python File button with ^C.
+    // Nothing in this project needs an activated terminal.
+    "python.terminal.activateEnvironment": false,
+    // On Python 3.13 and newer, this feature makes every Python prompt opened in this folder,
+    // including Shift+Enter, import code.py in place of a standard module with the same name.
+    "python.terminal.shellIntegration.enabled": false
+}
